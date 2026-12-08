@@ -69,9 +69,8 @@ The “Other” employment category includes several groups, such as students, r
 | --- | --- |
 | `Statistical Analysis Codes.R` | Data preparation, descriptive analysis, chi-square tests, crude odds ratios, visualizations, and additional logistic regression evaluation. |
 | `Predictive Modelling Codes.ipynb` | SMOTE-N oversampling, classifier comparison, adjusted logistic regression, confounding assessment, and model diagnostics. |
-| `Employment and MDE Final Term Paper - Group 3.docx` | Complete research paper containing the background, methods, results, interpretation, and references. |
 | `NSDUH_2024_full.csv` | Required source dataset; obtain separately. |
-| `mydf.csv` | Prepared six-column dataset used by the Python notebook; generate using the R export command below. |
+| `cleandata.csv` | Prepared six-column dataset used by the Python notebook; generate using the R export command. |
 
 ## Methodology
 
